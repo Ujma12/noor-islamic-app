@@ -1,0 +1,6 @@
+{
+  "name": "Noor",
+  "description": "Serene daily Islamic companion for the 99 Names of Allah, contextual mood-based duas, daily reflections, prayer times, and mindful spiritual wellness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
